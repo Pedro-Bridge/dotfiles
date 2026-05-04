@@ -1,0 +1,61 @@
+#---- Backgrounds ----
+[bg]
+rounded = 10
+border_width = 1
+background_color = #0c0c10 95
+border_color = #e8c547 25
+
+[bg]
+rounded = 8
+border_width = 1
+background_color = #e8c547 15
+border_color = #e8c547 80
+
+#---- Panel ----
+panel_monitor = all
+panel_position = left center vertical
+panel_size = 52 90%
+panel_margin = 6 0
+panel_padding = 6 6 6
+panel_dock = 0
+panel_layer = normal
+panel_items = TSEC
+wm_menu = 0
+taskbar_mode = single_desktop
+panel_background_id = 1
+
+#---- Taskbar ----
+taskbar_padding = 4 4 4
+taskbar_background_id = 1
+taskbar_active_background_id = 1
+
+#---- Tasks ----
+task_icon = 1
+task_text = 0
+task_maximum_size = 40 40
+task_centered = 1
+task_padding = 6 6 6
+task_background_id = 1
+task_active_background_id = 2
+task_urgent_background_id = 2
+task_iconified_background_id = 1
+task_icon_asb = 70 0 0
+task_active_icon_asb = 100 0 20
+
+#---- Systray ----
+systray = 1
+systray_padding = 4 4 4
+systray_background_id = 1
+systray_sort = ascending
+systray_icon_size = 18
+systray_icon_asb = 80 0 0
+systray_monitor = primary
+
+#---- Clock ----
+time1_format = %H
+time2_format = %M
+time1_font = JetBrainsMono Nerd Font Bold 10
+time2_font = JetBrainsMono Nerd Font 9
+clock_padding = 4 10 4
+clock_background_id = 1
+clock_tooltip = %A, %d %B %Y

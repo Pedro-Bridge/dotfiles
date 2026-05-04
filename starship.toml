@@ -1,0 +1,20 @@
+format = """$directory $git_branch$git_status $character"""
+
+[directory]
+style = "bold #e8c547"
+format = "[ $path]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+style = "dimmed #6a6a90"
+format = "[· $branch]($style)"
+symbol = ""
+
+[git_status]
+style = "bold #7a3a3a"
+format = "[$all_status$ahead_behind]($style)"
+
+[character]
+success_symbol = "[▶](bold #e8c547)"
+error_symbol = "[▶](bold #7a3a3a)"

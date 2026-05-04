@@ -1,0 +1,67 @@
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+  color: #c8d8e8;
+}
+
+.dashboard {
+    background-color: #1e2a3a;
+    border: 1px solid #e8c547;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #e8c547;
+    margin-bottom: 8px;
+}
+
+.section {
+    background-color: #16202e;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.section-title {
+    color: #e8c547;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.slider trough {
+    background-color: #2a3a4a;
+    border-radius: 4px;
+    min-height: 4px;
+}
+
+.slider trough highlight {
+    background-color: #e8c547;
+    border-radius: 4px;
+}
+
+.slider slider {
+    background-color: #e8c547;
+    border-radius: 50%;
+    min-width: 14px;
+    min-height: 14px;
+}
+
+.stat-box {
+    background-color: #1e2a3a;
+    border: 1px solid #2a3a4a;
+    border-radius: 8px;
+    padding: 12px 20px;
+}
+
+.stat-value {
+    color: #e8c547;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.wifi-name {
+    color: #c8d8e8;
+    font-size: 13px;
+}

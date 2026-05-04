@@ -1,0 +1,59 @@
+* {
+    background-color: #0c0c10;
+    text-color: #3a3a50;
+}
+
+window {
+    width: 400px;
+    border: 1px;
+    border-color: #1a1a24;
+    border-radius: 4px;
+    background-color: #0c0c10;
+}
+
+inputbar {
+    background-color: #08080c;
+    padding: 10px 14px;
+    spacing: 8px;
+    children: [textbox-prompt-colon, entry];
+}
+
+prompt {
+    text-color: #e8c547;
+    str: "⚛";
+}
+
+textbox-prompt-colon {
+    text-color: #e8c547;
+    str: "⚛  // search...";
+}
+
+entry {
+    text-color: #c8c8d8;
+    placeholder: "";
+    placeholder-color: #2a2a38;
+}
+
+listview {
+    padding: 6px 0px;
+    lines: 6;
+}
+
+element {
+    padding: 7px 14px;
+    background-color: #0c0c10;
+}
+
+element selected {
+    background-color: #13131c;
+    text-color: #c8c8d8;
+}
+
+element-text {
+    text-color: inherit;
+    background-color: inherit;
+}
+
+textbox {
+    text-color: #2a2a38;
+}
